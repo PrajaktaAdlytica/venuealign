@@ -1,0 +1,23 @@
+name: Publish Hostinger branch
+on:
+  push:
+    branches: [main]
+    paths: ['public/**', '.github/workflows/hostinger.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: hostinger-publish
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: main
+      - name: Publish the static document root
+        run: |
+          git subtree split --prefix=public -b hostinger-release
+          git push origin hostinger-release:refs/heads/hostinger
