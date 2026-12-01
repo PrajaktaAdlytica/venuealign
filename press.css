@@ -1,0 +1,7 @@
+.funding-note{display:flex;align-items:center;gap:.65rem;width:fit-content;max-width:100%;margin:0 0 1rem;padding:.55rem .75rem;background:#173632;color:#fff8e7;border:1px solid #749086;border-radius:3px;font:600 .78rem/1.45 Manrope,Arial,sans-serif;text-decoration:none;text-align:left}
+.funding-note time{font-variant-numeric:tabular-nums;white-space:nowrap;color:#e1d5a8}
+.funding-note b{font-size:1rem}
+a.funding-note:hover,a.funding-note:focus-visible{background:#264e43;text-decoration:underline;text-underline-offset:.2em}
+.office{margin:1rem 0;font:inherit;font-style:normal}.office span{display:inline-block;margin-top:.5rem}
+.press-copy.wrap{max-width:720px;padding-block:clamp(2rem,6vw,6rem);font-size:1.12rem}.press-copy h2{font-size:clamp(2rem,4vw,3rem);margin:2rem 0 1rem}.press-copy p{margin:0 0 1rem}
+@media(max-width:480px){.funding-note{font-size:.72rem;gap:.45rem;padding:.45rem .6rem}}
